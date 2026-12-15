@@ -2,7 +2,7 @@
 
 ## Report a vulnerability
 
-Email **ihsaan@fosis.org.uk** with the subject "Security report".
+Email **tech.ihsaan@fosis.org.uk** with the subject "Security report".
 Do not open a public issue, pull request, or discussion for a security problem.
 
 Include:

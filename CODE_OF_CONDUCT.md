@@ -18,7 +18,7 @@ everyone who takes part.
 
 ## Report a problem
 
-Email **ihsaan@fosis.org.uk** with the subject "Code of conduct".
+Email **tech.ihsaan@fosis.org.uk** with the subject "Code of conduct".
 Maintainers review reports privately. They may edit or remove content, or
 remove a person from the organisation, to keep the community safe.
 
