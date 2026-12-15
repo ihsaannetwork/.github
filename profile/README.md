@@ -12,6 +12,14 @@ Muslim students and young professionals, and helps volunteers run its services.
 
 Only `public-website` is public. The other repositories are private.
 
+## Activity
+
+![GitHub activity in IHSAAN repositories](https://raw.githubusercontent.com/ihsaannetwork/.github/main/assets/github-activity.svg)
+
+Commits, pull requests, issues, and reviews in the `ihsaannetwork`
+repositories over the last year. Private repositories count in the total.
+These repositories are new, so earlier months are empty.
+
 ## Join the team
 
 Volunteers join with their own GitHub account. Ask a team owner for an invitation.
